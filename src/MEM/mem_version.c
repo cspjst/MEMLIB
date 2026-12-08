@@ -2,8 +2,8 @@
 #include "../include/DOS/dos_version.h"
 
 #if DOS_VERSION < MEM_MIN_DOS_VERSION
-#error vendored DOSLIB headers incorrect version
 #pragma message("found DOSLIB " DOS_VERSION_STRING)
+#error vendored DOSLIB headers incorrect version
 #endif
 
 unsigned int mem_version() {
