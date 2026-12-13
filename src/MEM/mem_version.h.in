@@ -13,6 +13,8 @@
 
 #define MEM_VERSION_STRING "@PROJECT_VERSION@"
 
+#define MEM_MIN_DOS_VERSION 0x0008
+
 /**
 * @brief   Version of MEM.LIB as built.
 *
