@@ -9,7 +9,9 @@
 © Jeremy Simon Thornton 2024   v 0.6.2
 ```
 # MEMLIB
-DOS memory arena and memory tools.
+C99/8086 library for DOS memory: an arena allocator, memory dumps and string tools.
+
+Part of RETROLIB: C99 and 8086 assembly for the 16-bit IBM PC, XT, AT and clones, built with Open Watcom (large model).
 
 > [!NOTE]
 > I write my own code and use Claude for code review, test harnesses and planning; it writes library code only when I ask.
