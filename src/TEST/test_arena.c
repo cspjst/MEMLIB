@@ -1,3 +1,7 @@
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
 #include "test_arena.h"
 
 #include <stdio.h>
@@ -90,9 +94,9 @@ void test_exhaustion() {
     dos_memsize_t cap = mem_arena_capacity(arena);
     dos_memsize_t allocated = 0;
 
-    while(1) { // Allocate in small chunks until exhausted
+    while (1) { // Allocate in small chunks until exhausted
         void* ptr = mem_arena_alloc(arena, 1);
-        if(ptr == NULL) break;
+        if (ptr == NULL) break;
         allocated++;
     }
 

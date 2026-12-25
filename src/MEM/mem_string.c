@@ -1,6 +1,10 @@
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
 #include "mem_string.h"
 
-int mem_cmp(const void *s1, const void *s2, int n) {
+int mem_cmp(const void* s1, const void* s2, int n) {
     if (!s1 || !s2) return (s1 > s2) - (s1 < s2);
 
     const unsigned char* _s1 = (const unsigned char*)s1;
@@ -23,8 +27,8 @@ void* mem_mem(const void* haystack, int hsize, const void* needle, int nsize) {
     const unsigned char* hay = (const unsigned char*)haystack;
     const unsigned char* ndl = (const unsigned char*)needle;
 
-    while(nsize <= hsize--) {
-        if(mem_cmp(hay, ndl, nsize) == 0) return (void*)hay;
+    while (nsize <= hsize--) {
+        if (mem_cmp(hay, ndl, nsize) == 0) return (void*)hay;
         hay++;
     }
 

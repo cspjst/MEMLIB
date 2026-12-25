@@ -1,3 +1,7 @@
+/**
+ *  @author      Jeremy Simon Thornton
+ *  @copyright   2026 Jeremy Simon Thornton
+ */
 #ifndef MEM_VERSION_H
 #define MEM_VERSION_H
 
@@ -12,6 +16,8 @@
 #define MEM_VERSION        ((MEM_VERSION_MAJOR << 8) | MEM_VERSION_MINOR)
 
 #define MEM_VERSION_STRING "0.6.2"
+
+#define MEM_MIN_DOS_VERSION 0x0008
 
 /**
 * @brief   Version of MEM.LIB as built.
