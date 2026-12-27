@@ -5,7 +5,7 @@
 ██║╚██╔╝██║██╔══╝  ██║╚██╔╝██║██║     ██║██╔══██╗
 ██║ ╚═╝ ██║███████╗██║ ╚═╝ ██║███████╗██║██████╔╝
 ╚═╝     ╚═╝╚══════╝╚═╝     ╚═╝╚══════╝╚═╝╚═════╝
- © Jeremy Simon Thornton 2024 v 0.6.2
+ © Jeremy Simon Thornton 2024 v 0.6.3
 ```
 # MEMLIB
 C99/8086 library for DOS memory: an arena allocator, memory dumps and string tools.
@@ -23,4 +23,4 @@ Vendored, so this repo builds on its own: headers in `src/include/<LIB>/`, libra
 
 | Library | Vendored as | Version | Minimum |
 |---|---|---|---|
-| [DOSLIB](https://github.com/cspjst/DOSLIB) | `DOS` | 0.8.5 | 0.8 (`MEM_MIN_DOS_VERSION`) |
+| [DOSLIB](https://github.com/cspjst/DOSLIB) | `DOS` | 0.8.6 | 0.8.0 (`MEM_MIN_DOS_VERSION`) |

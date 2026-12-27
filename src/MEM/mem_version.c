@@ -5,7 +5,7 @@
 #include "mem_version.h"
 #include "../include/DOS/dos_version.h"
 
-#if DOS_VERSION < MEM_MIN_DOS_VERSION
+#if DOS_VERSION_FULL < MEM_MIN_DOS_VERSION
 #pragma message("found DOSLIB " DOS_VERSION_STRING)
 #error vendored DOSLIB headers incorrect version
 #endif

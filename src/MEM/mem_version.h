@@ -7,7 +7,7 @@
 
 #define MEM_VERSION_MAJOR  0
 #define MEM_VERSION_MINOR  6
-#define MEM_VERSION_PATCH  2
+#define MEM_VERSION_PATCH  3
 
 /**
  * single comparable value: 0xMMmm (major high byte, minor low byte)
@@ -15,9 +15,15 @@
  */
 #define MEM_VERSION        ((MEM_VERSION_MAJOR << 8) | MEM_VERSION_MINOR)
 
-#define MEM_VERSION_STRING "0.6.2"
+/**
+ * full comparable value: 0xMMmmpp (major, minor and patch a byte each), a long
+ * for the minimum-version checks, which must be able to name a patch
+ */
+#define MEM_VERSION_FULL   ((MEM_VERSION_MAJOR * 65536L) | (MEM_VERSION_MINOR << 8) | MEM_VERSION_PATCH)
 
-#define MEM_MIN_DOS_VERSION 0x0008
+#define MEM_VERSION_STRING "0.6.3"
+
+#define MEM_MIN_DOS_VERSION 0x000800
 
 /**
 * @brief   Version of MEM.LIB as built.
