@@ -47,7 +47,7 @@ configure_file(
   @ONLY
 )
 configure_file(
-  ${CMAKE_CURRENT_SOURCE_DIR}/../README.md.in
+  ${CMAKE_CURRENT_SOURCE_DIR}/README.md.in
   ${CMAKE_CURRENT_SOURCE_DIR}/../README.md
   @ONLY
 )
